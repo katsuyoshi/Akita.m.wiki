@@ -1,1 +1,1 @@
-Welcome to the Akita.m wiki!
+[[開催記録]]  

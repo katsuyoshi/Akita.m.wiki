@@ -10,7 +10,9 @@ Akita.mの目指している所
 
 Akita.mに参加するには
 ---
-(あとでかく)
+開催情報はtwitterで呟いてますので[#akitamハッシュタグ](http://twitter.com/#!/search/%23akitam)で検索して下さい。  
+最近はこくちーずの方で参加受付してますので、[こちら](http://kokucheese.com/main/host/Akita.m)も覗いてみて下さい。  
+facebookの方に[グループ](http://ja-jp.facebook.com/groups/225574890816006/?ap=1)を作ってますので興味のある方は参加して下さい。一番確実に情報を得られると思います。  
 
 開催記録
 ---

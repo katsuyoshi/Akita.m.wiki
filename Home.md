@@ -24,6 +24,11 @@ facebookの方に[グループ](http://ja-jp.facebook.com/groups/225574890816006
 * [[2010年]] 第五回〜第十六回  
 * [[2009年]] 第一回〜第四回  
 
+↑はほとんど書いてないので↓の方が詳しいです。  
+
+* [募集一覧 第十回〜](http://kokucheese.com/main/host/Akita.m)  
+* [募集一覧 第一回〜第九回](http://atnd.org/users/2038)  
+
 開催の動機
 ---
 (あとでかく)

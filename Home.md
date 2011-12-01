@@ -29,7 +29,10 @@ facebookの方に[グループ](http://ja-jp.facebook.com/groups/225574890816006
 * [募集一覧 第十回〜](http://kokucheese.com/main/host/Akita.m)  
 * [募集一覧 第一回〜第九回](http://atnd.org/users/2038)  
 
-[[スライド]]
+スライド
+---
+
+* [[スライド]] 一覧
 
 開催の動機
 ---

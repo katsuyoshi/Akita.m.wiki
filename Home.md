@@ -49,6 +49,7 @@ rbを名乗る程Rubyを使いこなしていないので、得意とするObjec
 メディア
 ---
 ### [秋田経済新聞](http://akita.keizai.biz/)
+* [秋田のIT技術者3団体が交流イベント「デジコミュ秋田」開催へ  ](http://akita.keizai.biz/headline/1591/)
 * [秋田で「祭り」向けアプリ開発－曳山の現在地を配信](http://akita.keizai.biz/headline/1009/)
 * [iPadが買えない秋田で「触れてみる会」－地元プログラマーが企画](http://akita.keizai.biz/headline/942/)
 * [秋田でプログラマーらの交流会「Akita.m」－雑談交え仕事に生かす](http://akita.keizai.biz/headline/842/)
